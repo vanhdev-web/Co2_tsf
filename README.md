@@ -5,6 +5,41 @@
 ## Project Description
 
 This project focuses on time series forecasting to predict CO2 levels.  It utilizes historical CO2 data to train machine learning models and forecast future CO2 concentrations. The repository includes two primary approaches: direct forecasting and recursive forecasting. The data analysis and reporting is facilitated by YData profiling.
+## Table of Contents
+
+. [Dataset Overview](#dataset-overview)  
+. [Features and Functionality](#features-and-functionality)  
+. [Technology Stack](#technology-stack)  
+. [Prerequisites](#prerequisites)  
+. [Installation Instructions](#installation-instructions)  
+. [Usage Guide](#usage-guide)  
+. [Data](#data)  
+. [CO2 Report.html Details](#co2-reporthtml-details)  
+. [Contributing Guidelines](#contributing-guidelines)  
+. [License Information](#license-information)  
+. [Contact/Support Information](#contactsupport-information)
+
+
+## Dataset Overview
+* Dataset overview  
+![ảnh demo](https://drive.google.com/uc?export=view&id=17OJbAbSOiLTIDurb-7ccD0m099f_eFuJ)
+
+
+* Samples   
+![ảnh demo](https://drive.google.com/uc?export=view&id=1GwBxuCaMg6BReEYBUIy9BZAvaY0D6Z4k)
+
+
+* Variables  
+![ảnh demo](https://drive.google.com/uc?export=view&id=1jNIMXlYMTkONe0ms3yGZO_VoiP9-R4ur)  
+![ảnh demo](https://drive.google.com/uc?export=view&id=1eM_DpI43Y2NMYBABU8nYo5NcSwKUhN2d)
+
+
+* Co2 by Time  
+![ảnh demo](https://drive.google.com/uc?export=view&id=145XDppIOIE9FpP5uExXmixVd3XMrr2-t)
+
+
+* Prediction Co2 by Time  
+* ![ảnh demo](https://drive.google.com/uc?export=view&id=1DgViqEl_X_jGJXJfZkqbgU8TIuf3KAOg)
 
 ## Features and Functionality
 
